@@ -8,6 +8,7 @@
 
 📄 Document
 
+- Code Coverage
 - API Spec
 - Data Modeling
 - Architecture
