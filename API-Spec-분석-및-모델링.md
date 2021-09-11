@@ -26,3 +26,4 @@
 
 - User와 Profile은 일대일 관계
 - Follow는 엔티티로 가져가느냐 관계로 정의하고 가느냐 엔티티 구성이 달라진다.
+  - [팔로우/팔로우 기능 테이블 관계 맵핑](https://www.inflearn.com/questions/5093)
