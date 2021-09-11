@@ -7,8 +7,9 @@
 
 > 기능 요구사항
 
-- 사용자 등록(Registration)
-- 사용자 로그인(Authentication)
+- 인증 토큰 불필요
+  - 사용자 등록(Registration)
+  - 사용자 로그인(Authentication)
 
 - 인증 토큰 필요
   - 현재 사용자 조회
