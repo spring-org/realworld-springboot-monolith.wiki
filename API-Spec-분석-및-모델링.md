@@ -32,3 +32,5 @@
   - [팔로우/팔로우 기능 테이블 관계 맵핑](https://www.inflearn.com/questions/5093)
 
 - User 내에 Follow를 포함하는 방식으로 구성하느냐, User와 Follow 엔티티를 따로 구성하느냐 관련 로직의 위치가 달라진다.
+
+### User와 Article과의 관계 구성
