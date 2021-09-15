@@ -22,8 +22,13 @@
 - 설계된 Entity를 기준으로 POJO 테스트 코드 작성
 - @DataJpaTest를 통해 Jpa 테스트
 
-### User 와 Profile 간의 관계
+### User와 Profile 엔티티 간의 관계 구성
 
-- User와 Profile은 일대일 관계
-- Follow는 엔티티로 가져가느냐 관계로 정의하고 가느냐 엔티티 구성이 달라진다.
+- User와 Profile 엔티티는 일대일 관계
+
+### User와 Follow간의 관계 구성
+
+- Follow는 엔티티로 가져가느냐 User와의 관계로 정의하고 가느냐 엔티티 구성이 달라진다.
   - [팔로우/팔로우 기능 테이블 관계 맵핑](https://www.inflearn.com/questions/5093)
+
+- User 내에 Follow를 포함하는 방식으로 구성하느냐, User와 Follow 엔티티를 따로 구성하느냐 관련 로직의 위치가 달라진다.
