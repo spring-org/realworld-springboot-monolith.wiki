@@ -16,6 +16,16 @@
   - 사용자 팔로우
   - 사용자 언팔로우
 
+|도메인|METHOD|URI|Prarameter|Authentication|RETURN|
+|:---:|:---:|:---:|:---:|:---:|:---:|
+|User|POST|/api/users/login|email, password|X|User|
+|User|POST|/api/users|email, username, password|X|User|
+|User|GET|/api/user| - |O|User|
+|User|PUT|/api/user|email, username, password, image, bio|O|User|
+|Profile|GET|/api/prifiles/:username|username|O/X|Profile|
+|Profile|POST|/api/prifiles/:username/follow|username|O|Profile|
+|Profile|DELETE|/api/prifiles/:username/follow|username|O|Profile|
+
 ## 모델링
 
 - 확인된 API Spec을 기준으로 TDD를 통해 Entity 설계
