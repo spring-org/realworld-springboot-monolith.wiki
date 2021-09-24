@@ -42,6 +42,9 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|
 |Tag|DELETE|/api/tags| - |X|TagResponse|
 
+### URI에 대한 문제제기
+
+- username은 유니크한가?
 
 ## 모델링
 
