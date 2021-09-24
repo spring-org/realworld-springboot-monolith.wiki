@@ -18,13 +18,13 @@
 
 |도메인|METHOD|URI|Prarameter|Authentication|RETURN|
 |:---:|:---:|:---:|:---:|:---:|:---:|
-|User|POST|/api/users/login|email, password|X|User|
-|User|POST|/api/users|email, username, password|X|User|
-|User|GET|/api/user| - |O|User|
-|User|PUT|/api/user|email, username, password, image, bio|O|User|
-|Profile|GET|/api/prifiles/:username|username|O/X|Profile|
-|Profile|POST|/api/prifiles/:username/follow|username|O|Profile|
-|Profile|DELETE|/api/prifiles/:username/follow|username|O|Profile|
+|User|POST|/api/users/login|email, password|X|UserResponse|
+|User|POST|/api/users|email, username, password|X|UserResponse|
+|User|GET|/api/user| - |O|UserResponse|
+|User|PUT|/api/user|email, username, password, image, bio|O|UserResponse|
+|Profile|GET|/api/prifiles/:username|username|O/X|ProfileResponse|
+|Profile|POST|/api/prifiles/:username/follow|username|O|ProfileResponse|
+|Profile|DELETE|/api/prifiles/:username/follow|username|O|ProfileResponse|
 |Articles|GET|/api/articles/feed|limit, offset|O|MultiArticlesResponse|
 |Articles|GET|/api/articles|tag, author, favorited, limit, offset|X|MultiArticlesResponse|
 |Articles|POST|/api/articles|article|O|SingleArticleResponse|
