@@ -16,3 +16,18 @@ Jacoco 라이브러리를 추가하여 개발 시 html report를 통해 미비�
 ### 추가적인 확장방법
 
 - xml 리포트로 sonarqube와 연동하여 기능에 대한 확장이 가능하다.
+
+### Jacoco 코드 커버리지 Lombok 코드 제외 방법
+
+```
+    // lombok에서 생성된 메서드를 무시할 수 있도록 설정하는 어노테이션
+    @Generated
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (!(o instanceof Comment)) return false;
+        Comment comment = (Comment) o;
+        return Objects.equals(id, comment.id);
+    }
+
+```
