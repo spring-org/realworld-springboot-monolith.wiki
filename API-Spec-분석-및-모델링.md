@@ -3,18 +3,7 @@
 - [Postman Collection](https://github.com/gothinkster/realworld/tree/main/api)
 - [FrontEnd API](https://realworld-temp-api.herokuapp.com/api-docs/)
 
-> **기능 요구사항**
-
-- 인증 토큰 불필요
-  - 사용자 등록(Registration)
-  - 사용자 로그인(Authentication)
-
-- 인증 토큰 필요
-  - 현재 사용자 조회
-  - 사용자 수정
-  - 사용자 프로필 조회
-  - 사용자 팔로우
-  - 사용자 언팔로우
+> 사용자 관련
 
 |도메인|METHOD|URI|Prarameter|Authentication|RETURN|
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -25,6 +14,11 @@
 |Profile|GET|/api/prifiles/:username|username|O/X|ProfileResponse|
 |Profile|POST|/api/prifiles/:username/follow|username|O|ProfileResponse|
 |Profile|DELETE|/api/prifiles/:username/follow|username|O|ProfileResponse|
+
+> 글 관련
+
+|도메인|METHOD|URI|Prarameter|Authentication|RETURN|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 |Articles|GET|/api/articles/feed|limit, offset|O|MultiArticlesResponse|
 |Articles|GET|/api/articles|tag, author, favorited, limit, offset|X|MultiArticlesResponse|
 |Articles|POST|/api/articles|article|O|SingleArticleResponse|
@@ -34,8 +28,18 @@
 |Comments|GET|/api/articles/:slug/comments|slug|X|MultipleCommentsResponse|
 |Comments|POST|/api/articles/:slug/comments|slug, comment|O|SingleCommentResponse|
 |Comments|POST|/api/articles/:slug/comments/:id|slug, id|O| - |
+
+> 글 좋아요 관련 
+
+|도메인|METHOD|URI|Prarameter|Authentication|RETURN|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 |Favorites|POST|/api/articles/:slug/favorite|slug|O|SingleArticleResponse|
 |Favorites|DELETE|/api/articles/:slug/favorite|slug|O|SingleArticleResponse|
+
+> 태그 관련
+
+|도메인|METHOD|URI|Prarameter|Authentication|RETURN|
+|:---:|:---:|:---:|:---:|:---:|:---:|
 |Tag|DELETE|/api/tags| - |X|TagResponse|
 
 
