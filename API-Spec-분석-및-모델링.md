@@ -25,6 +25,19 @@
 |Profile|GET|/api/prifiles/:username|username|O/X|Profile|
 |Profile|POST|/api/prifiles/:username/follow|username|O|Profile|
 |Profile|DELETE|/api/prifiles/:username/follow|username|O|Profile|
+|Articles|GET|/api/articles/feed|limit, offset|O|MultiArticlesResponse|
+|Articles|GET|/api/articles|tag, author, favorited, limit, offset|X|MultiArticlesResponse|
+|Articles|POST|/api/articles|article|O|SingleArticleResponse|
+|Articles|GET|/api/articles/:slug|slug|X|SingleArticleResponse|
+|Articles|PUT|/api/articles/:slug|slug, article|O|SingleArticleResponse|
+|Articles|DELETE|/api/articles/:slug|slug|O| - |
+|Comments|GET|/api/articles/:slug/comments|slug|X|MultipleCommentsResponse|
+|Comments|POST|/api/articles/:slug/comments|slug, comment|O|SingleCommentResponse|
+|Comments|POST|/api/articles/:slug/comments/:id|slug, id|O| - |
+|Favorites|POST|/api/articles/:slug/favorite|slug|O|SingleArticleResponse|
+|Favorites|DELETE|/api/articles/:slug/favorite|slug|O|SingleArticleResponse|
+|Tag|DELETE|/api/tags| - |X|TagResponse|
+
 
 ## 모델링
 
