@@ -12,3 +12,7 @@ Jacoco 라이브러리를 추가하여 개발 시 html report를 통해 미비�
 - build.gradle에 라이브러리 추가
 - test.gradle를 생성하여 구체적인 분석 방법을 설정
 - 실행 방법에 대한 커스텀
+
+### 추가적인 확장방법
+
+- xml 리포트로 sonarqube와 연동하여 기능에 대한 확장이 가능하다.
