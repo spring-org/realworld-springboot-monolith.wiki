@@ -54,7 +54,7 @@
 
 ### User와 Profile 엔티티 간의 관계 구성
 
-- User와 Profile 엔티티는 일대일 관계
+- User내에 Profile 관련 필드를 포함하고 있는 것으로 구성 JPA를 사용하므로 @Embedded와 @Embeddable 어노테이션을 활용하여 구현하였다.
 
 ### User와 Follow간의 관계 구성
 
@@ -62,5 +62,8 @@
   - [팔로우/팔로우 기능 테이블 관계 맵핑](https://www.inflearn.com/questions/5093)
 
 - User 내에 Follow를 포함하는 방식으로 구성하느냐, User와 Follow 엔티티를 따로 구성하느냐 관련 로직의 위치가 달라진다.
+- User와 Follow 간는 1:N, N:1 구성으로 FromUser-Follow-ToUser 관계를 갖도록 구성하여 Follow 엔티티를 구성하였다.
 
 ### User와 Article과의 관계 구성
+
+- 사용자가 다수의 글을 작성할 수 있으므로 1:N 관계를 가지며 양방향 연관관계를 갖도록 구성하였다.
