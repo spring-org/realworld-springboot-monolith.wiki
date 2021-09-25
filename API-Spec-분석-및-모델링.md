@@ -52,6 +52,8 @@
 - 설계된 Entity를 기준으로 POJO 테스트 코드 작성
 - @DataJpaTest를 통해 Jpa 테스트
 
+![domain_architecture](https://github.com/realworld-club/realworld-spring-boot-example-sr/blob/feature/refactor_structure/docs/images/domain_architecture.png)
+
 ### User와 Profile 엔티티 간의 관계 구성
 
 - User내에 Profile 관련 필드를 포함하고 있는 것으로 구성 JPA를 사용하므로 @Embedded와 @Embeddable 어노테이션을 활용하여 구현하였다.
@@ -67,3 +69,4 @@
 ### User와 Article과의 관계 구성
 
 - 사용자가 다수의 글을 작성할 수 있으므로 1:N 관계를 가지며 양방향 연관관계를 갖도록 구성하였다.
+
