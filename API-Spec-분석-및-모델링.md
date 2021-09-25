@@ -49,8 +49,11 @@
 ## 모델링
 
 - 확인된 API Spec을 기준으로 TDD를 통해 Entity 설계
-- 설계된 Entity를 기준으로 POJO 테스트 코드 작성
-- @DataJpaTest를 통해 Jpa 테스트
+- 테스트 작성 시 POJO 테스트, Slice 테스트를 최대한 활용하도록 한다.
+- Domain Entity에 대한 객체 생성 테스트
+- Domain Repository Layer에 대해 @DataJpaTest를 활용하여 Repository 단순 기능 테스트
+- Service Layer에 대해 Slice 테스트하는 방법을 알아보기, 그 전가지는 통합테스트로 진행(@SpringBootTest)
+- Presentation Layer에 대한 테스트 방법들 알아보기
 
 ![domain_architecture](https://github.com/realworld-club/realworld-spring-boot-example-sr/blob/feature/refactor_structure/docs/images/domain_architecture.png)
 
