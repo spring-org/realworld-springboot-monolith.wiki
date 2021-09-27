@@ -8,11 +8,10 @@
 
 📄 Document
 
-- Code Coverage
 - API Spec
 - Data Modeling
-- Architecture
-- Authentication
+- Code Coverage
+- Architecture Test
 
 💡읽어볼 글
 
