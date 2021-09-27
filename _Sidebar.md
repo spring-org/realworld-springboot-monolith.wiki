@@ -1,5 +1,5 @@
 HOME
-API Spec 분석
+API Spec 분석:
 모델링
-Code Coverage
-해결해야할 문제
+Code Coverage:
+해결해야할 문제:
