@@ -1,5 +1,5 @@
-- [HOME](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki)
-API Spec 분석:
-모델링
-Code Coverage:
-해결해야할 문제:
+* [HOME](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki)
+* [API Spec 분석](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki/API-Spec-분석-및-모델링)
+* [모델링](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki/API-Spec-분석-및-모델링#모델링)
+* [Code Coverage](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki/Code-Coverage)
+* [해결해야할 문제](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki/해결해야할-문제)
