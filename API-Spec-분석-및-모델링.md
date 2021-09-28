@@ -55,8 +55,6 @@
 - **Service Layer**에 대해 Slice 테스트하는 방법을 알아보기, 그 전가지는 통합테스트로 진행(@SpringBootTest)
 - **Presentation Layer**에 대한 테스트 방법들 알아보기
 
-![domain_architecture](https://github.com/realworld-club/realworld-spring-boot-example-sr/blob/feature/refactor_structure/docs/images/domain_architecture.png)
-
 ### User와 Profile 엔티티 간의 관계 구성
 
 - User내에 Profile 관련 필드를 포함하고 있는 것으로 구성 JPA를 사용하므로 @Embedded와 @Embeddable 어노테이션을 활용하여 구현하였다.
