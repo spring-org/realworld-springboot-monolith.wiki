@@ -73,3 +73,6 @@
 
 ### User와 Article에 대한 Favorite 관계 구성
 
+### User와 Article에 대한 Comment 도메인
+
+### Article과 Tag
