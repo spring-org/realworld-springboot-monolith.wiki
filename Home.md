@@ -4,7 +4,8 @@
 
 - jdk:11
 - springboot:2.5.4
-- springframework:5.3.9
+- jacoco:0.8.6
+- archunit:0.21.0
 
 📄 Document
 
