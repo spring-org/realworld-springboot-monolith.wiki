@@ -1,6 +1,6 @@
 * [HOME](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki)
 * [API Spec 분석](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki/API-Spec-분석-및-모델링)
-    * [모델링](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki/API-Spec-분석-및-모델링#모델링)
+    * [모델링](https://github.com/realworld-club/realworld-springboot-monolith/wiki/모델링#모델링)
 * [프로젝트 레이어 아키텍처](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki/프로젝트-레이어-아키텍처)
     * [프로젝트 아키텍처 테스트](https://github.com/realworld-club/realworld-springboot-monolith/wiki/프로젝트-아키텍처-테스트)
 * [Code Coverage](https://github.com/realworld-club/realworld-spring-boot-example-sr/wiki/Code-Coverage)
