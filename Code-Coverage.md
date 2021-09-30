@@ -32,4 +32,20 @@ Jacoco 라이브러리를 추가하여 개발 시 html report를 통해 미비�
 
 ```
 
-### SonarQube
+## SonarQube
+
+- sonarcloud 연동
+
+```
+plugins {
+  id "org.sonarqube" version "3.3"
+}
+
+sonarqube {
+    properties {
+        property "sonar.projectKey", {project_key}
+        property "sonar.organization", {organization_key}
+        property "sonar.host.url", "https://sonarcloud.io"
+    }
+}
+```
