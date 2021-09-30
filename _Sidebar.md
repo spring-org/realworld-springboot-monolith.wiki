@@ -6,4 +6,4 @@
 * [Code Coverage](https://github.com/spring-org/realworld-spring-boot-example-sr/wiki/Code-Coverage)
     * [Jacoco](https://github.com/spring-org/realworld-spring-boot-example-sr/wiki/Code-Coverage#jacoco-란)
     * [SonarQube](https://github.com/spring-org/realworld-springboot-monolith/wiki/Code-Coverage#sonarqube)
-* [해결해야할 문제](https://github.com/spring-org/realworld-spring-boot-example-sr/wiki/해결해야할-문제)
+* [해결해야할 문제](https://github.com/spring-org/realworld-springboot-monolith/wiki/해결해야할-문제)
