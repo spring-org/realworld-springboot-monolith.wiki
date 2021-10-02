@@ -4,6 +4,7 @@
 * [프로젝트 레이어 아키텍처](https://github.com/spring-org/realworld-springboot-monolith/wiki/프로젝트-레이어-아키텍처)
     * [프로젝트 아키텍처 테스트](https://github.com/spring-org/realworld-springboot-monolith/wiki/프로젝트-아키텍처-테스트)
 * [Code Coverage](https://github.com/spring-org/realworld-springboot-monolith/wiki/Code-Coverage)
+    * [테스트 코드를 작성한 방식](https://github.com/spring-org/realworld-springboot-monolith/wiki/테스트-코드를-작성하는-방법)
     * [Jacoco](https://github.com/spring-org/realworld-springboot-monolith/wiki/Code-Coverage#jacoco-란)
     * [SonarQube](https://github.com/spring-org/realworld-springboot-monolith/wiki/Code-Coverage#sonarqube)
 * [해결해야할 문제](https://github.com/spring-org/realworld-springboot-monolith/wiki/해결해야할-문제)
