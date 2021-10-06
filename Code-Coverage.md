@@ -9,6 +9,7 @@ Jacoco 라이브러리를 추가하여 개발 시 html report를 통해 미비�
 ## 참고
 
 - [Tecoble - 코드 커버리지](https://tecoble.techcourse.co.kr/post/2020-10-24-code-coverage/)
+- [branch - 코드 커버리지 80% 넘긴 썰](https://brunch.co.kr/@leehosung/43)
 
 ### Jacoco 란?
 
