@@ -6,6 +6,10 @@ Jacoco 라이브러리를 추가하여 개발 시 html report를 통해 미비�
 
 - 코드 커버리지 도구를 사용함으로써 리포트로 현재 코드에 대한 분석도 가능하지만, 테스트 코드를 작성하면서 레이어드 아키텍처의 레이어별 관심사에 대해 생각을 하게 되었다.
 
+## 참고
+
+- [Tecoble - 코드 커버리지](https://tecoble.techcourse.co.kr/post/2020-10-24-code-coverage/)
+
 ### Jacoco 란?
 
 - Java 코드의 커버리지를 체크하는 라이브러리
