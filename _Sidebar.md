@@ -7,4 +7,5 @@
     * [테스트 코드를 작성한 방식](https://github.com/spring-org/realworld-springboot-monolith/wiki/테스트-코드를-작성하는-방법)
     * [Jacoco](https://github.com/spring-org/realworld-springboot-monolith/wiki/Code-Coverage#jacoco-란)
     * [SonarQube](https://github.com/spring-org/realworld-springboot-monolith/wiki/Code-Coverage#sonarqube)
+* [보안 인증(JWT) 처리 하기](https://github.com/spring-org/realworld-springboot-monolith/wiki/JWT-기반-인증-처리하기)
 * [해결해야할 문제](https://github.com/spring-org/realworld-springboot-monolith/wiki/해결해야할-문제)
