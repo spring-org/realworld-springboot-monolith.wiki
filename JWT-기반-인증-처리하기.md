@@ -5,5 +5,9 @@
 
 ## JsonWebToken을 발급
 
+- Json Web Token에 대한 라이브러리를 추가
+
+## Interceptor 및 ArgumentResolver를 통해 인증처리
+
 ## Security Filter를 추가하여 도메인 로직에서 분리
 
