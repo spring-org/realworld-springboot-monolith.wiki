@@ -11,3 +11,10 @@
 
 ## Security Filter를 추가하여 도메인 로직에서 분리
 
+### AuthenticationFilter
+
+- 로그인 URI에 대한 필터로 JWT 토큰을 발급하는 필터
+
+### AuthorizationFilter
+
+- JWT 토큰의 정보를 통해 인가 처리를 하는 필터
