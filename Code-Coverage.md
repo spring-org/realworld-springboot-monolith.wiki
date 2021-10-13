@@ -43,6 +43,10 @@ Jacoco 라이브러리를 추가하여 개발 시 html report를 통해 미비�
 
 ## SonarQube
 
+> jacoco & sonarcloud 연동 시 xml 리포트 가지고 분석
+
+`xml.enabled ture` 설정 필수
+
 - sonarcloud 연동
 
 ```
