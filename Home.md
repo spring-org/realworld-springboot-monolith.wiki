@@ -1,4 +1,4 @@
-# Project List
+# Project Summary
 
 ⚙️ Application Stack
 
