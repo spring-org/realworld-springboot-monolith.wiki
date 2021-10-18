@@ -5,6 +5,8 @@
 - 시큐리티 필터에 관련된 내용만 별도의 프로젝트로 생성 및 테스트 후 적용 
   - [spring-security-filter-jwt](https://github.com/spring-org/spring-security-filter-jwt)
 
+![JWT Flow](https://github.com/spring-org/realworld-springboot-monolith/blob/develop/docs/images/flow_AuthenticationFlow.png)
+
 ## JsonWebToken을 발급
 
 - Json Web Token에 대한 라이브러리를 추가
