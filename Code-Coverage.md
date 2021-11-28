@@ -62,3 +62,7 @@ sonarqube {
     }
 }
 ```
+
+### SonarCloud 적용 DashBoard
+
+- [realworld-springboot-monolith 대시보드](https://sonarcloud.io/dashboard?id=spring-org_realworld-springboot-monolith)
