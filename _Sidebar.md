@@ -1,6 +1,6 @@
 * [HOME](https://github.com/spring-org/realworld-springboot-monolith/wiki)
 * [API Spec 분석](https://github.com/spring-org/realworld-springboot-monolith//wiki/API-Spec-분석-및-모델링)
-    * [모델링](https://github.com/spring-org/realworld-springboot-monolith/wiki/모델링#모델링)
+    * [Modeling](https://github.com/spring-org/realworld-springboot-monolith/wiki/모델링#모델링)
 * [Layered Architecture](https://github.com/spring-org/realworld-springboot-monolith/wiki/프로젝트-레이어-아키텍처)
     * [Layered Architecture Test](https://github.com/spring-org/realworld-springboot-monolith/wiki/프로젝트-아키텍처-테스트)
 * [Code Coverage](https://github.com/spring-org/realworld-springboot-monolith/wiki/Code-Coverage)
